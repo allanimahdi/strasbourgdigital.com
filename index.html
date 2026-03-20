@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta
+      name="description"
+      content="Strasbourgdigital : développement digital de A à Z pour PME. UX/UI, mailing, cloud AWS & Google Cloud, IA et livraisons rapides."
+    />
+    <title>Strasbourgdigital.com - Transition digitale</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body class="lang-fr">
+    <script>
+      (function(){
+        var raw = (new URLSearchParams(window.location.search).get("lang") || "fr").toLowerCase();
+        document.body.classList.remove("lang-fr","lang-en");
+        document.body.classList.add(raw.startsWith("en") ? "lang-en" : "lang-fr");
+      })();
+    </script>
+    <a class="skip-link" href="#main">Aller au contenu</a>
+
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" data-basehref="index.html" href="index.html" aria-label="Strasbourgdigital">
+          <img class="brand-mark" src="assets/strasbourgdigitale/logosanstext.png" alt="Logo Strasbourgdigital" />
+          <span class="brand-name">
+            <strong>Strasbourgdigital</strong>
+            <span>
+              <span class="i18n-fr">Transition <span class="brand-digital">digitale</span> pour PME</span>
+              <span class="i18n-en"><span class="brand-digital">Digital</span> transition for SMEs</span>
+            </span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Navigation principale">
+          <a data-basehref="index.html" href="index.html">
+            <span class="i18n-fr">Accueil</span><span class="i18n-en">Home</span>
+          </a>
+          <a data-basehref="realisation.html" href="realisation.html">
+            <span class="i18n-fr">Réalisations</span><span class="i18n-en">Realisation</span>
+          </a>
+          <a data-basehref="about.html" href="about.html">
+            <span class="i18n-fr">À propos</span><span class="i18n-en">About</span>
+          </a>
+          <a data-basehref="contact.html" href="contact.html">
+            <span class="i18n-fr">Contact</span><span class="i18n-en">Contact</span>
+          </a>
+        </nav>
+
+        <div class="actions">
+          <div class="lang-switch" aria-label="Changer de langue">
+            <a
+              data-basehref="index.html"
+              href="index.html?lang=fr"
+              data-current="fr"
+              aria-current="page"
+            >
+              FR
+            </a>
+            <a data-basehref="index.html" href="index.html?lang=en" data-current="en">EN</a>
+          </div>
+          <a class="btn btn-primary" data-basehref="contact.html" href="contact.html?lang=fr">
+            <span class="i18n-fr">Demander un devis</span><span class="i18n-en">Request a quote</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="container">
+      <section class="hero">
+        <div class="hero-grid">
+          <div>
+            <h1 class="h1">
+              <span class="i18n-fr">Votre transition digitale,</span>
+              <span class="i18n-en">Your digital transition,</span>
+              <span class="i18n-fr">sans friction</span>
+              <span class="i18n-en">without friction</span>
+            </h1>
+
+            <p class="lead">
+              <span class="i18n-fr">
+                Strasbourgdigital aide les petites et moyennes entreprises à construire des systèmes digitaux fiables et performants :
+                UX/UI, mailing, AWS &amp; Google Cloud, et jusqu’à l’IA et les exigences avancées.
+              </span>
+              <span class="i18n-en">
+                Strasbourgdigital helps small and medium companies build reliable, high-performance digital systems:
+                UX/UI, mailing, AWS &amp; Google Cloud, and all the way up to AI and advanced requirements.
+              </span>
+            </p>
+
+            <div class="hero-ctas">
+              <a class="btn btn-primary" data-basehref="realisation.html" href="realisation.html?lang=fr">
+                <span class="i18n-fr">Voir les réalisations</span><span class="i18n-en">View realisations</span>
+              </a>
+              <a class="btn btn-ghost" data-basehref="contact.html" href="contact.html?lang=fr">
+                <span class="i18n-fr">Parler de votre projet</span><span class="i18n-en">Talk about your project</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <section aria-labelledby="services">
+        <div class="section-head">
+          <h2 id="services">
+            <span class="i18n-fr">Un partenaire pour tout votre système digital</span>
+            <span class="i18n-en">A partner for your whole digital system</span>
+          </h2>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="chip"><span class="i18n-fr">UX/UI</span><span class="i18n-en">UX/UI</span></div>
+            <h3>
+              <span class="i18n-fr">Design moderne et expérience utilisateur</span>
+              <span class="i18n-en">Modern design and user experience</span>
+            </h3>
+            <p>
+              <span class="i18n-fr">Cadrage, prototypes, parcours utilisateurs et UI responsives.</span>
+              <span class="i18n-en">Discovery, prototypes, user journeys, and responsive UI.</span>
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="chip"><span class="i18n-fr">Mailing</span><span class="i18n-en">Mailing</span></div>
+            <h3>
+              <span class="i18n-fr">Campagnes efficaces et délivrabilité</span>
+              <span class="i18n-en">Effective campaigns and deliverability</span>
+            </h3>
+            <p>
+              <span class="i18n-fr">Templates, automatisations, segmentation et suivi.</span>
+              <span class="i18n-en">Templates, automation, segmentation, and tracking.</span>
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="chip"><span class="i18n-fr">Cloud</span><span class="i18n-en">Cloud</span></div>
+            <h3>
+              <span class="i18n-fr">AWS &amp; Google Cloud, déploiement maîtrisé</span>
+              <span class="i18n-en">AWS &amp; Google Cloud, controlled deployment</span>
+            </h3>
+            <p>
+              <span class="i18n-fr">Architecture, CI/CD, sécurité, scalabilité et monitoring.</span>
+              <span class="i18n-en">Architecture, CI/CD, security, scalability, and monitoring.</span>
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="chip"><span class="i18n-fr">IA</span><span class="i18n-en">AI</span></div>
+            <h3>
+              <span class="i18n-fr">IA utile : assistances, automatisations, recherche</span>
+              <span class="i18n-en">Practical AI: assistants, automation, search</span>
+            </h3>
+            <p>
+              <span class="i18n-fr">Intégration d’outils IA et besoins avancés, adaptés à vos cas d’usage.</span>
+              <span class="i18n-en">Integration of AI tools and advanced needs tailored to your use cases.</span>
+            </p>
+          </article>
+
+          <article class="card" style="grid-column: span 2;">
+            <div class="chip"><span class="i18n-fr">Développement A à Z</span><span class="i18n-en">End-to-end development</span></div>
+            <h3>
+              <span class="i18n-fr">Une seule équipe pour aller du besoin à la mise en ligne</span>
+              <span class="i18n-en">One team to go from need to launch</span>
+            </h3>
+            <p>
+              <span class="i18n-fr">UX/UI, développement web/mobile, QA, déploiement et accompagnement. Toujours orienté performance et délais.</span>
+              <span class="i18n-en">UX/UI, web/mobile development, QA, deployment, and support. Always focused on performance and deadlines.</span>
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="showroom">
+        <div class="section-head">
+          <h2 id="showroom">
+            <span class="i18n-fr">Showroom : Web Apps &amp; Mobile Apps</span>
+            <span class="i18n-en">Showroom: Web Apps &amp; Mobile Apps</span>
+          </h2>
+        </div>
+
+        <div class="grid-3">
+          <a class="card app-card app-card-link" data-basehref="annoncia.html" href="annoncia.html?lang=fr" aria-label="Voir la fiche technique Annoncia.org">
+            <div class="app-logo">
+              <img src="assets/logos-realisations/annoncia.org.png" alt="Logo Annoncia.org" />
+            </div>
+            <div>
+              <h3>Annoncia.org</h3>
+              <p class="i18n-fr">Portail d’annonces : expérience de recherche fluide et performance.</p>
+              <p class="i18n-en">Listings portal: smooth search experience and performance.</p>
+              <div class="meta">
+                <span class="chip">Web</span>
+                <span class="chip">Performance</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="card app-card app-card-link" data-basehref="oltrefrontiera.html" href="oltrefrontiera.html?lang=fr" aria-label="Voir la fiche technique Oltrefrontiera.ch">
+            <div class="app-logo">
+              <img src="assets/logos-realisations/oltre-frontiera.png" alt="Logo Oltrefrontiera.ch" />
+            </div>
+            <div>
+              <h3>Oltrefrontiera.ch</h3>
+              <p class="i18n-fr">Solution web : contenus et parcours pensés pour engager.</p>
+              <p class="i18n-en">Web solution: content and journeys built to engage.</p>
+              <div class="meta">
+                <span class="chip">Web</span>
+                <span class="chip">UX/UI</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="card app-card app-card-link" data-basehref="mascenepro.html" href="mascenepro.html?lang=fr" aria-label="Voir la fiche technique mascenepro.com">
+            <div class="app-logo">
+              <img src="assets/logos-realisations/mascenepro.com.png" alt="Logo mascenepro.com" />
+            </div>
+            <div>
+              <h3>mascenepro.com</h3>
+              <p class="i18n-fr">Site performant et maintenable : conception orientée produit.</p>
+              <p class="i18n-en">High-performing, maintainable site: product-oriented design.</p>
+              <div class="meta">
+                <span class="chip">Web</span>
+                <span class="chip">Scalable</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="card app-card app-card-link" data-basehref="postitable.html" href="postitable.html?lang=fr" aria-label="Voir la fiche technique postitable.com">
+            <div class="app-logo">
+              <img src="assets/logos-realisations/postitable.com.png" alt="Logo postitable.com" />
+            </div>
+            <div>
+              <h3>postitable.com</h3>
+              <p class="i18n-fr">Expérience digitale : publication, mise en relation, conversion.</p>
+              <p class="i18n-en">Digital experience: publishing, matching, conversion.</p>
+              <div class="meta">
+                <span class="chip">Web</span>
+                <span class="chip">Conversion</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="card app-card app-card-link" data-basehref="saxncotunis.html" href="saxncotunis.html?lang=fr" aria-label="Voir la fiche technique saxncotunis.com">
+            <div class="app-logo">
+              <img src="assets/logos-realisations/Saxncotunis.com.png" alt="Logo saxncotunis.com" />
+            </div>
+            <div>
+              <h3>saxncotunis.com</h3>
+              <p class="i18n-fr">Communication digitale orientée performance : responsive &amp; rapide.</p>
+              <p class="i18n-en">Performance-first digital communication: responsive &amp; fast.</p>
+              <div class="meta">
+                <span class="chip">Mobile-ready</span>
+                <span class="chip">Speed</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="card app-card app-card-link" data-basehref="lajawqa.html" href="lajawqa.html?lang=fr" aria-label="Voir la fiche technique La Jawqa">
+            <div class="app-logo">
+              <img src="assets/logos-realisations/la-jawqa.jpeg" alt="Logo La Jawqa" />
+            </div>
+            <div>
+              <h3>La Jawqa</h3>
+              <p class="i18n-fr">Application orientée identité de marque, design clair et navigation fluide.</p>
+              <p class="i18n-en">Brand-focused application with clean design and smooth navigation.</p>
+              <div class="meta">
+                <span class="chip">Web</span>
+                <span class="chip">Branding</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section aria-labelledby="trust">
+        <div class="section-head">
+          <h2 id="trust">
+            <span class="i18n-fr">Ils nous ont fait confiance</span>
+            <span class="i18n-en">Trusted by</span>
+          </h2>
+        </div>
+
+        <div class="trust-logos" role="list" aria-label="Logos clients">
+          <a class="trust-logo" role="listitem" href="https://annoncia.org" target="_blank" rel="noopener noreferrer" aria-label="Visiter annoncia.org">
+            <img src="assets/logos-realisations/annoncia.org.png" alt="Logo Annoncia.org" />
+          </a>
+          <a class="trust-logo" role="listitem" href="https://oltrefrontiera.ch" target="_blank" rel="noopener noreferrer" aria-label="Visiter oltrefrontiera.ch">
+            <img src="assets/logos-realisations/oltre-frontiera.png" alt="Logo Oltrefrontiera.ch" />
+          </a>
+          <a class="trust-logo" role="listitem" href="https://mascenepro.com" target="_blank" rel="noopener noreferrer" aria-label="Visiter mascenepro.com">
+            <img src="assets/logos-realisations/mascenepro.com.png" alt="Logo mascenepro.com" />
+          </a>
+          <a class="trust-logo" role="listitem" href="https://postitable.com" target="_blank" rel="noopener noreferrer" aria-label="Visiter postitable.com">
+            <img src="assets/logos-realisations/postitable.com.png" alt="Logo postitable.com" />
+          </a>
+          <a class="trust-logo" role="listitem" href="https://saxncotunis.com" target="_blank" rel="noopener noreferrer" aria-label="Visiter saxncotunis.com">
+            <img src="assets/logos-realisations/Saxncotunis.com.png" alt="Logo saxncotunis.com" />
+          </a>
+          <a class="trust-logo" role="listitem" href="https://lajawqa.com" target="_blank" rel="noopener noreferrer" aria-label="Visiter lajawqa.com">
+            <img src="assets/logos-realisations/la-jawqa.jpeg" alt="Logo La Jawqa" />
+          </a>
+        </div>
+      </section>
+
+      <section aria-labelledby="process">
+        <div class="section-head">
+          <h2 id="process">
+            <span class="i18n-fr">Un process simple pour livrer vite</span>
+            <span class="i18n-en">A simple process to deliver fast</span>
+          </h2>
+        </div>
+
+        <div class="timeline">
+          <div class="step">
+            <div class="num">1</div>
+            <h3><span class="i18n-fr">Cadrage</span><span class="i18n-en">Discovery</span></h3>
+            <p><span class="i18n-fr">Objectifs, contraintes, parcours et planning.</span><span class="i18n-en">Goals, constraints, journeys, and timeline.</span></p>
+          </div>
+          <div class="step">
+            <div class="num">2</div>
+            <h3><span class="i18n-fr">UX/UI</span><span class="i18n-en">UX/UI</span></h3>
+            <p><span class="i18n-fr">Prototypes, design system, maquettes.</span><span class="i18n-en">Prototypes, design system, mockups.</span></p>
+          </div>
+          <div class="step">
+            <div class="num">3</div>
+            <h3><span class="i18n-fr">Développement</span><span class="i18n-en">Development</span></h3>
+            <p><span class="i18n-fr">Web/mobile, intégrations et itérations rapides.</span><span class="i18n-en">Web/mobile, integrations, rapid iterations.</span></p>
+          </div>
+          <div class="step">
+            <div class="num">4</div>
+            <h3><span class="i18n-fr">Déploiement</span><span class="i18n-en">Deployment</span></h3>
+            <p><span class="i18n-fr">AWS/GCP, sécurité, CI/CD, performance.</span><span class="i18n-en">AWS/GCP, security, CI/CD, performance.</span></p>
+          </div>
+          <div class="step">
+            <div class="num">5</div>
+            <h3><span class="i18n-fr">Accompagnement</span><span class="i18n-en">Support</span></h3>
+            <p><span class="i18n-fr">QA, suivi, améliorations et évolution.</span><span class="i18n-en">QA, monitoring, improvements, evolution.</span></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-grid">
+        <div>
+          <strong>Strasbourgdigital</strong>
+          <p style="margin:10px 0 0;">
+            <span class="i18n-fr">Développement digital A à Z pour PME. Rapide, propre, performant.</span>
+            <span class="i18n-en">End-to-end digital development for SMEs. Fast, clean, performant.</span>
+          </p>
+          <p style="margin:10px 0 0;">
+            <span class="i18n-fr">Adresse :</span><span class="i18n-en">Address :</span>
+            <br />2 petite rue d’Austerlitz, Strasbourg 67000
+          </p>
+          <p style="margin:10px 0 0;">
+            <span class="i18n-fr">Email :</span><span class="i18n-en">Email :</span>
+            <a href="mailto:allanimaahdi@gmail.com" style="font-weight:900;color:var(--text);text-decoration:none;">allanimaahdi@gmail.com</a>
+          </p>
+        </div>
+
+        <div class="footer-links" aria-label="Liens rapides">
+          <a data-basehref="index.html" href="index.html?lang=fr"><span class="i18n-fr">Accueil</span><span class="i18n-en">Home</span></a>
+          <a data-basehref="realisation.html" href="realisation.html?lang=fr"><span class="i18n-fr">Réalisations</span><span class="i18n-en">Realisation</span></a>
+          <a data-basehref="about.html" href="about.html?lang=fr"><span class="i18n-fr">À propos</span><span class="i18n-en">About</span></a>
+          <a data-basehref="contact.html" href="contact.html?lang=fr"><span class="i18n-fr">Contact</span><span class="i18n-en">Contact</span></a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+

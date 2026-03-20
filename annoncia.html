@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <title>Article technique - Annoncia</title>
+    <meta name="description" content="Stack technique de Annoncia" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body class="lang-fr">
+    <script>(function(){var raw=(new URLSearchParams(window.location.search).get("lang")||"fr").toLowerCase();document.body.classList.remove("lang-fr","lang-en");document.body.classList.add(raw.startsWith("en")?"lang-en":"lang-fr");})();</script>
+    <header class="topbar"><div class="container topbar-inner"><a class="brand" data-basehref="index.html" href="index.html"><img class="brand-mark" src="assets/strasbourgdigitale/logosanstext.png" alt="Logo Strasbourgdigital" /><span class="brand-name"><strong>Strasbourgdigital</strong><span><span class="i18n-fr">Transition <span class="brand-digital">digitale</span> pour PME</span><span class="i18n-en"><span class="brand-digital">Digital</span> transition for SMEs</span></span></span></a><div class="actions"><div class="lang-switch"><a data-basehref="annoncia.html" href="annoncia.html?lang=fr" data-current="fr" aria-current="page">FR</a><a data-basehref="annoncia.html" href="annoncia.html?lang=en" data-current="en">EN</a></div></div></div></header>
+    <main class="container">
+      <section class="article-hero">
+        <h1 class="article-title">Annoncia</h1>
+        <p class="article-sub"><span class="i18n-fr">Une marketplace petites annonces complete, connectant web admin et apps mobiles natives avec des briques IA de reconnaissance image.</span><span class="i18n-en">A full classified marketplace connecting web admin and native mobile apps with AI-powered image recognition blocks.</span></p>
+        <div class="article-banner"><span class="article-pill">Node + Express</span><span class="article-pill">MongoDB</span><span class="article-pill">Angular 21</span><span class="article-pill">Kotlin/Compose</span><span class="article-pill">SwiftUI</span><span class="article-pill">Vision AI</span></div>
+      </section>
+      <section class="article-section"><article class="article-card"><h2>Stack technique</h2><div class="article-grid">
+        <div class="article-item"><strong>Backend</strong><span>Node.js, Express, MongoDB (Mongoose)</span></div>
+        <div class="article-item"><strong>Backoffice</strong><span>Angular 21</span></div>
+        <div class="article-item"><strong>Android</strong><span>Kotlin + Jetpack Compose</span></div>
+        <div class="article-item"><strong>iOS</strong><span>SwiftUI</span></div>
+        <div class="article-item"><strong>Auth</strong><span>JWT + bcryptjs</span></div>
+        <div class="article-item"><strong>Image</strong><span>Sharp, multer, heic-convert</span></div>
+        <div class="article-item"><strong>AI/ML</strong><span>Google Vision, AWS Rekognition, TensorFlow.js</span></div>
+        <div class="article-item"><strong>Email</strong><span>nodemailer + AWS SES</span></div>
+        <div class="article-item"><strong>Storage</strong><span>Local uploads</span></div>
+      </div></article></section>
+      <section class="article-section"><article class="article-card"><h2>Architecture</h2><ul class="article-list">
+        <li><span class="i18n-fr">REST API Express centrale qui alimente tous les clients.</span><span class="i18n-en">Central Express REST API serving all clients.</span></li>
+        <li><span class="i18n-fr">Backoffice Angular SPA avec proxy vers backend.</span><span class="i18n-en">Angular SPA backoffice with backend proxy.</span></li>
+        <li><span class="i18n-fr">Apps mobiles natives Android et iOS (annoncia-native).</span><span class="i18n-en">Native Android and iOS apps (annoncia-native).</span></li>
+        <li><span class="i18n-fr">MongoDB centralise users, ads, categories.</span><span class="i18n-en">MongoDB centralizes users, ads, categories.</span></li>
+        <li><span class="i18n-fr">Pipeline reconnaissance image pour auto-categorisation.</span><span class="i18n-en">Image recognition pipeline for auto-categorization.</span></li>
+      </ul><div class="article-highlight"><span class="i18n-fr">Impact produit: publication d'annonce plus rapide et meilleure qualite de classification des contenus.</span><span class="i18n-en">Product impact: faster ad publishing and better content classification quality.</span></div></article></section>
+      <section class="article-section"><article class="article-card"><h2>Fonctionnalites clefs</h2><ul class="article-list">
+        <li><span class="i18n-fr">Creation d'annonces avec photos camera/galerie.</span><span class="i18n-en">Ad creation with camera/gallery photos.</span></li>
+        <li><span class="i18n-fr">Auto-categorie via Google Vision et AWS Rekognition.</span><span class="i18n-en">Auto-category via Google Vision and AWS Rekognition.</span></li>
+        <li><span class="i18n-fr">Detection voiture avec TensorFlow.js.</span><span class="i18n-en">Car detection with TensorFlow.js.</span></li>
+        <li><span class="i18n-fr">Compression image + support HEIF.</span><span class="i18n-en">Image compression + HEIF support.</span></li>
+        <li><span class="i18n-fr">Recherche/filtres, favoris, detail annonce avec contact (call/email).</span><span class="i18n-en">Search/filters, favorites, ad detail with contact (call/email).</span></li>
+        <li><span class="i18n-fr">Backoffice: dashboard, ads CRUD, users, categories, settings, ML training.</span><span class="i18n-en">Backoffice: dashboard, ads CRUD, users, categories, settings, ML training.</span></li>
+        <li><span class="i18n-fr">Comparaison API recognition + auto-training data management.</span><span class="i18n-en">Recognition API comparison + auto-training data management.</span></li>
+      </ul></article></section>
+    </main>
+  </body>
+</html>
+

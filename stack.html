@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <title>Stacks techniques - Strasbourgdigital.com</title>
+    <meta
+      name="description"
+      content="Articles techniques des applications developpees par Strasbourgdigital."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body class="lang-fr">
+    <script>
+      (function(){
+        var raw = (new URLSearchParams(window.location.search).get("lang") || "fr").toLowerCase();
+        document.body.classList.remove("lang-fr","lang-en");
+        document.body.classList.add(raw.startsWith("en") ? "lang-en" : "lang-fr");
+      })();
+    </script>
+    <a class="skip-link" href="#main">Aller au contenu</a>
+
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" data-basehref="index.html" href="index.html" aria-label="Strasbourgdigital">
+          <img class="brand-mark" src="assets/strasbourgdigitale/logosanstext.png" alt="Logo Strasbourgdigital" />
+          <span class="brand-name">
+            <strong>Strasbourgdigital</strong>
+            <span>
+              <span class="i18n-fr">Transition <span class="brand-digital">digitale</span> pour PME</span>
+              <span class="i18n-en"><span class="brand-digital">Digital</span> transition for SMEs</span>
+            </span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Navigation principale">
+          <a data-basehref="index.html" href="index.html"><span class="i18n-fr">Accueil</span><span class="i18n-en">Home</span></a>
+          <a data-basehref="realisation.html" href="realisation.html"><span class="i18n-fr">Realisations</span><span class="i18n-en">Realisation</span></a>
+          <a data-basehref="about.html" href="about.html"><span class="i18n-fr">A propos</span><span class="i18n-en">About</span></a>
+          <a data-basehref="contact.html" href="contact.html"><span class="i18n-fr">Contact</span><span class="i18n-en">Contact</span></a>
+        </nav>
+
+        <div class="actions">
+          <div class="lang-switch" aria-label="Changer de langue">
+            <a data-basehref="stack.html" href="stack.html?lang=fr" data-current="fr" aria-current="page">FR</a>
+            <a data-basehref="stack.html" href="stack.html?lang=en" data-current="en">EN</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="container">
+      <section class="hero" style="padding-top:34px;">
+        <h1 class="h1" style="font-size:38px;">
+          <span class="i18n-fr">Articles techniques par application</span>
+          <span class="i18n-en">Technical articles per app</span>
+        </h1>
+        <p class="lead">
+          <span class="i18n-fr">Chaque fiche detaille une stack representative: frontend, backend, cloud, performance et securite.</span>
+          <span class="i18n-en">Each article details a representative stack: frontend, backend, cloud, performance, and security.</span>
+        </p>
+      </section>
+
+      <section aria-labelledby="articles-list">
+        <div class="section-head">
+          <h2 id="articles-list"><span class="i18n-fr">Choisir une application</span><span class="i18n-en">Choose an application</span></h2>
+        </div>
+        <div class="grid-3">
+          <a class="card app-card app-card-link" data-basehref="annoncia.html" href="annoncia.html?lang=fr">
+            <div class="app-logo"><img src="assets/logos-realisations/annoncia.org.png" alt="Logo Annoncia.org" /></div>
+            <div><h3>Annoncia.org</h3></div>
+          </a>
+          <a class="card app-card app-card-link" data-basehref="oltrefrontiera.html" href="oltrefrontiera.html?lang=fr">
+            <div class="app-logo"><img src="assets/logos-realisations/oltre-frontiera.png" alt="Logo Oltrefrontiera.ch" /></div>
+            <div><h3>Oltrefrontiera.ch</h3></div>
+          </a>
+          <a class="card app-card app-card-link" data-basehref="mascenepro.html" href="mascenepro.html?lang=fr">
+            <div class="app-logo"><img src="assets/logos-realisations/mascenepro.com.png" alt="Logo mascenepro.com" /></div>
+            <div><h3>mascenepro.com</h3></div>
+          </a>
+          <a class="card app-card app-card-link" data-basehref="postitable.html" href="postitable.html?lang=fr">
+            <div class="app-logo"><img src="assets/logos-realisations/postitable.com.png" alt="Logo postitable.com" /></div>
+            <div><h3>postitable.com</h3></div>
+          </a>
+          <a class="card app-card app-card-link" data-basehref="saxncotunis.html" href="saxncotunis.html?lang=fr">
+            <div class="app-logo"><img src="assets/logos-realisations/Saxncotunis.com.png" alt="Logo saxncotunis.com" /></div>
+            <div><h3>saxncotunis.com</h3></div>
+          </a>
+          <a class="card app-card app-card-link" data-basehref="lajawqa.html" href="lajawqa.html?lang=fr">
+            <div class="app-logo"><img src="assets/logos-realisations/la-jawqa.jpeg" alt="Logo La Jawqa" /></div>
+            <div><h3>La Jawqa</h3></div>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-grid">
+        <div>
+          <strong>Strasbourgdigital</strong>
+          <p style="margin:10px 0 0;"><span class="i18n-fr">Developpement digital A a Z pour PME.</span><span class="i18n-en">End-to-end digital development for SMEs.</span></p>
+        </div>
+        <div class="footer-links">
+          <a data-basehref="index.html" href="index.html?lang=fr"><span class="i18n-fr">Accueil</span><span class="i18n-en">Home</span></a>
+          <a data-basehref="realisation.html" href="realisation.html?lang=fr"><span class="i18n-fr">Realisations</span><span class="i18n-en">Realisation</span></a>
+          <a data-basehref="contact.html" href="contact.html?lang=fr"><span class="i18n-fr">Contact</span><span class="i18n-en">Contact</span></a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+

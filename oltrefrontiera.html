@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <title>Article technique - Oltrefrontiera</title>
+    <meta name="description" content="Stack technique de Oltrefrontiera.ch" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body class="lang-fr">
+    <script>(function(){var raw=(new URLSearchParams(window.location.search).get("lang")||"fr").toLowerCase();document.body.classList.remove("lang-fr","lang-en");document.body.classList.add(raw.startsWith("en")?"lang-en":"lang-fr");})();</script>
+    <header class="topbar"><div class="container topbar-inner"><a class="brand" data-basehref="index.html" href="index.html"><img class="brand-mark" src="assets/strasbourgdigitale/logosanstext.png" alt="Logo Strasbourgdigital" /><span class="brand-name"><strong>Strasbourgdigital</strong><span><span class="i18n-fr">Transition <span class="brand-digital">digitale</span> pour PME</span><span class="i18n-en"><span class="brand-digital">Digital</span> transition for SMEs</span></span></span></a><div class="actions"><div class="lang-switch"><a data-basehref="oltrefrontiera.html" href="oltrefrontiera.html?lang=fr" data-current="fr" aria-current="page">FR</a><a data-basehref="oltrefrontiera.html" href="oltrefrontiera.html?lang=en" data-current="en">EN</a></div></div></div></header>
+    <main class="container">
+      <section class="article-hero">
+        <h1 class="article-title">Oltrefrontiera.ch</h1>
+        <p class="article-sub"><span class="i18n-fr">Plateforme fan-club complete, avec backoffice operationnel et flux metier avances (tickets, membres, campagnes email).</span><span class="i18n-en">Complete fan-club platform with a production-ready backoffice and advanced business flows (tickets, members, email campaigns).</span></p>
+        <div class="article-banner"><span class="article-pill">React 18</span><span class="article-pill">Express API</span><span class="article-pill">MongoDB</span><span class="article-pill">JWT Auth</span><span class="article-pill">Excel Import</span><span class="article-pill">Bulk Email</span></div>
+      </section>
+      <section class="article-section"><article class="article-card"><h2>Stack technique</h2><div class="article-grid">
+        <div class="article-item"><strong>Frontend</strong><span>React 18, React Router v6, CRA</span></div>
+        <div class="article-item"><strong>HTTP</strong><span>Axios</span></div>
+        <div class="article-item"><strong>UI</strong><span>React Icons, React Quill</span></div>
+        <div class="article-item"><strong>Data</strong><span>xlsx import/export</span></div>
+        <div class="article-item"><strong>Backend</strong><span>Node.js, Express</span></div>
+        <div class="article-item"><strong>Database</strong><span>MongoDB + Mongoose</span></div>
+        <div class="article-item"><strong>Auth</strong><span>JWT, bcryptjs</span></div>
+        <div class="article-item"><strong>Validation</strong><span>express-validator</span></div>
+        <div class="article-item"><strong>Files & email</strong><span>multer, pdf-lib, jszip, libreoffice-convert, nodemailer</span></div>
+      </div></article></section>
+      <section class="article-section"><article class="article-card"><h2>Architecture</h2><ul class="article-list">
+        <li><span class="i18n-fr">Frontend React SPA separe du backend Express REST.</span><span class="i18n-en">React SPA frontend separated from Express REST backend.</span></li>
+        <li><span class="i18n-fr">MongoDB assure la persistance des contenus et processus admin.</span><span class="i18n-en">MongoDB stores content and admin processes.</span></li>
+        <li><span class="i18n-fr">Role-based access admin/user.</span><span class="i18n-en">Role-based access admin/user.</span></li>
+        <li><span class="i18n-fr">AuthContext synchronise l'etat de session cote client.</span><span class="i18n-en">AuthContext synchronizes auth state on the client.</span></li>
+      </ul><div class="article-highlight"><span class="i18n-fr">Valeur business: l'equipe du club peut piloter contenu, ventes et membres sans dependre d'un dev au quotidien.</span><span class="i18n-en">Business value: the club team can run content, sales, and members without depending on a developer daily.</span></div></article></section>
+      <section class="article-section"><article class="article-card"><h2>Fonctionnalites clefs</h2><ul class="article-list">
+        <li><span class="i18n-fr">Public: Home, News feed + details, ticket shop, partners, FAQ, contact.</span><span class="i18n-en">Public: Home, News feed + details, ticket shop, partners, FAQ, contact.</span></li>
+        <li><span class="i18n-fr">Auth complet: login, register, magic link, forgot/reset password.</span><span class="i18n-en">Complete auth: login, register, magic link, forgot/reset password.</span></li>
+        <li><span class="i18n-fr">Compte utilisateur + formulaires Juventus Card (request/lost card).</span><span class="i18n-en">User account + Juventus Card forms (request/lost card).</span></li>
+        <li><span class="i18n-fr">Admin: dashboard, CRUD News/Partners/Tickets, orders, users/subscribers/new members.</span><span class="i18n-en">Admin: dashboard, CRUD News/Partners/Tickets, orders, users/subscribers/new members.</span></li>
+        <li><span class="i18n-fr">Admin email templates + envoi massif + import Excel membres.</span><span class="i18n-en">Admin email templates + bulk sending + member Excel import.</span></li>
+      </ul></article></section>
+    </main>
+  </body>
+</html>
+

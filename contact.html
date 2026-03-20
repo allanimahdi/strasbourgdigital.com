@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <title>Contact - Strasbourgdigital.com</title>
+    <meta
+      name="description"
+      content="Contactez Mahdi Allani : 2 petite rue d'Austerlitz Strasbourg 67000 et allanimaahdi@gmail.com."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body class="lang-fr">
+    <script>
+      (function(){
+        var raw = (new URLSearchParams(window.location.search).get("lang") || "fr").toLowerCase();
+        document.body.classList.remove("lang-fr","lang-en");
+        document.body.classList.add(raw.startsWith("en") ? "lang-en" : "lang-fr");
+      })();
+    </script>
+    <a class="skip-link" href="#main">Aller au contenu</a>
+
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" data-basehref="index.html" href="index.html" aria-label="Strasbourgdigital">
+          <img class="brand-mark" src="assets/strasbourgdigitale/logosanstext.png" alt="Logo Strasbourgdigital" />
+          <span class="brand-name">
+            <strong>Strasbourgdigital</strong>
+            <span>
+              <span class="i18n-fr">Transition <span class="brand-digital">digitale</span> pour PME</span>
+              <span class="i18n-en"><span class="brand-digital">Digital</span> transition for SMEs</span>
+            </span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Navigation principale">
+          <a data-basehref="index.html" href="index.html">
+            <span class="i18n-fr">Accueil</span><span class="i18n-en">Home</span>
+          </a>
+          <a data-basehref="realisation.html" href="realisation.html">
+            <span class="i18n-fr">Réalisations</span><span class="i18n-en">Realisation</span>
+          </a>
+          <a data-basehref="about.html" href="about.html">
+            <span class="i18n-fr">À propos</span><span class="i18n-en">About</span>
+          </a>
+          <a data-basehref="contact.html" href="contact.html">
+            <span class="i18n-fr">Contact</span><span class="i18n-en">Contact</span>
+          </a>
+        </nav>
+
+        <div class="actions">
+          <div class="lang-switch" aria-label="Changer de langue">
+            <a data-basehref="contact.html" href="contact.html?lang=fr" data-current="fr" aria-current="page">FR</a>
+            <a data-basehref="contact.html" href="contact.html?lang=en" data-current="en">EN</a>
+          </div>
+          <a class="btn btn-primary" data-basehref="realisation.html" href="realisation.html?lang=fr">
+            <span class="i18n-fr">Voir le showroom</span><span class="i18n-en">See the showroom</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="container">
+      <section class="hero" style="padding-top:34px;">
+        <div class="section-head" style="margin-bottom:16px;">
+          <div>
+            <h1 class="h1" style="font-size:40px;">
+              <span class="i18n-fr">Contact</span>
+              <span class="i18n-en">Contact</span>
+            </h1>
+            <p class="lead" style="margin-top:10px;">
+              <span class="i18n-fr">Dites-moi ce dont vous avez besoin. Je réponds rapidement et je propose un plan d’action clair.</span>
+              <span class="i18n-en">Tell me what you need. I reply quickly and propose a clear action plan.</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="form" role="region" aria-label="Formulaire de contact">
+          <div style="display:flex; gap:14px; align-items:flex-start; flex-wrap:wrap; margin-bottom:14px;">
+            <div style="min-width:260px;">
+              <strong>Strasbourgdigital</strong>
+              <p style="margin:10px 0 0;">
+                <span class="i18n-fr">Adresse :</span><span class="i18n-en">Address :</span>
+                <br />2 petite rue d’Austerlitz, Strasbourg 67000
+              </p>
+              <p style="margin:10px 0 0;">
+                <span class="i18n-fr">Email :</span><span class="i18n-en">Email :</span>
+                <a href="mailto:allanimaahdi@gmail.com" style="font-weight:900;color:var(--text);text-decoration:none;">allanimaahdi@gmail.com</a>
+              </p>
+              <p class="note" style="margin-top:12px;">
+                <span class="i18n-fr">Préférez-vous écrire directement ?</span><span class="i18n-en">Prefer to email directly?</span>
+                <a href="mailto:allanimaahdi@gmail.com" style="font-weight:1000;color:var(--primary-2);text-decoration:none; margin-left:8px;">
+                  <span class="i18n-fr">Envoyer un email</span><span class="i18n-en">Send an email</span>
+                </a>
+              </p>
+            </div>
+
+          </div>
+
+          <form id="contact-form" data-email="allanimaahdi@gmail.com">
+            <div class="form-grid">
+              <div class="field">
+                <label for="name">
+                  <span class="i18n-fr">Nom</span><span class="i18n-en">Name</span>
+                </label>
+                <input
+                  id="name"
+                  name="name"
+                  type="text"
+                  required
+                  data-placeholder-fr="Votre nom"
+                  data-placeholder-en="Your name"
+                />
+              </div>
+
+              <div class="field">
+                <label for="email">
+                  <span class="i18n-fr">Email</span><span class="i18n-en">Email</span>
+                </label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  required
+                  data-placeholder-fr="votre@email.com"
+                  data-placeholder-en="your@email.com"
+                />
+              </div>
+            </div>
+
+            <div class="field" style="margin-top:12px;">
+              <label for="message">
+                <span class="i18n-fr">Message</span><span class="i18n-en">Message</span>
+              </label>
+              <textarea
+                id="message"
+                name="message"
+                required
+                data-placeholder-fr="Décrivez votre projet (objectif, délais, fonctionnalités)..."
+                data-placeholder-en="Describe your project (goal, deadline, features)..."
+              ></textarea>
+            </div>
+
+            <div class="form-actions">
+              <div class="note">
+                <span class="i18n-fr">En cliquant sur “Envoyer”, votre messagerie va s’ouvrir avec votre contenu.</span>
+                <span class="i18n-en">Clicking “Send” will open your email client with your content.</span>
+              </div>
+              <button class="btn btn-primary" type="submit">
+                <span class="i18n-fr">Envoyer</span><span class="i18n-en">Send</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-grid">
+        <div>
+          <strong>Strasbourgdigital</strong>
+          <p style="margin:10px 0 0;">
+            <span class="i18n-fr">Développement digital A à Z pour PME.</span>
+            <span class="i18n-en">End-to-end digital development for SMEs.</span>
+          </p>
+          <p style="margin:10px 0 0;">
+            <span class="i18n-fr">Adresse :</span><span class="i18n-en">Address :</span>
+            <br />2 petite rue d’Austerlitz, Strasbourg 67000
+          </p>
+          <p style="margin:10px 0 0;">
+            <span class="i18n-fr">Email :</span><span class="i18n-en">Email :</span>
+            <a href="mailto:allanimaahdi@gmail.com" style="font-weight:900;color:var(--text);text-decoration:none;">allanimaahdi@gmail.com</a>
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <a data-basehref="index.html" href="index.html?lang=fr"><span class="i18n-fr">Accueil</span><span class="i18n-en">Home</span></a>
+          <a data-basehref="realisation.html" href="realisation.html?lang=fr"><span class="i18n-fr">Réalisations</span><span class="i18n-en">Realisation</span></a>
+          <a data-basehref="about.html" href="about.html?lang=fr"><span class="i18n-fr">À propos</span><span class="i18n-en">About</span></a>
+          <a data-basehref="contact.html" href="contact.html?lang=fr"><span class="i18n-fr">Contact</span><span class="i18n-en">Contact</span></a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+

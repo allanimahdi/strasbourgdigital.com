@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="60" x2="1080" y2="540" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#eff6ff"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="200" y1="120" x2="980" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563eb" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#60a5fa" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" fill="url(#bg)"/>
+  <rect x="70" y="80" width="1060" height="440" rx="28" fill="url(#accent)" stroke="rgba(37,99,235,.22)" stroke-width="2"/>
+  <rect x="120" y="140" width="340" height="30" rx="15" fill="#93c5fd" opacity="0.65"/>
+  <rect x="120" y="195" width="520" height="18" rx="9" fill="#60a5fa" opacity="0.35"/>
+  <rect x="120" y="225" width="460" height="18" rx="9" fill="#3b82f6" opacity="0.25"/>
+  <rect x="120" y="330" width="220" height="140" rx="18" fill="#ffffff" opacity="0.9" stroke="rgba(15,23,42,.08)"/>
+  <rect x="370" y="330" width="260" height="140" rx="18" fill="#ffffff" opacity="0.9" stroke="rgba(15,23,42,.08)"/>
+  <rect x="650" y="330" width="380" height="140" rx="18" fill="#ffffff" opacity="0.9" stroke="rgba(15,23,42,.08)"/>
+  <text x="120" y="520" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial" font-size="26" fill="#0f172a" opacity="0.55">Screenshot à remplacer</text>
+  <text x="120" y="555" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial" font-size="16" fill="#0f172a" opacity="0.45">Ajoutez vos captures pour chaque application.</text>
+</svg>
+

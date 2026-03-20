@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <title>Article technique - La Jawqa</title>
+    <meta name="description" content="Stack technique de LaJawqa.com" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body class="lang-fr">
+    <script>(function(){var raw=(new URLSearchParams(window.location.search).get("lang")||"fr").toLowerCase();document.body.classList.remove("lang-fr","lang-en");document.body.classList.add(raw.startsWith("en")?"lang-en":"lang-fr");})();</script>
+    <header class="topbar"><div class="container topbar-inner"><a class="brand" data-basehref="index.html" href="index.html"><img class="brand-mark" src="assets/strasbourgdigitale/logosanstext.png" alt="Logo Strasbourgdigital" /><span class="brand-name"><strong>Strasbourgdigital</strong><span><span class="i18n-fr">Transition <span class="brand-digital">digitale</span> pour PME</span><span class="i18n-en"><span class="brand-digital">Digital</span> transition for SMEs</span></span></span></a><div class="actions"><div class="lang-switch"><a data-basehref="lajawqa.html" href="lajawqa.html?lang=fr" data-current="fr" aria-current="page">FR</a><a data-basehref="lajawqa.html" href="lajawqa.html?lang=en" data-current="en">EN</a></div></div></div></header>
+    <main class="container" id="main">
+      <section class="article-hero">
+        <h1 class="article-title">LaJawqa.com</h1>
+        <p class="article-sub"><span class="i18n-fr">Une plateforme de promotion musicale moderne, orientee performance SEO et autonomie de publication pour l'equipe.</span><span class="i18n-en">A modern music promotion platform focused on SEO performance and publishing autonomy for the team.</span></p>
+        <div class="article-banner">
+          <span class="article-pill">Next.js 16</span><span class="article-pill">React 19</span><span class="article-pill">Tailwind CSS 4</span><span class="article-pill">SQLite</span><span class="article-pill">MDX Editor</span><span class="article-pill">Cloudinary</span>
+        </div>
+      </section>
+
+      <section class="article-section"><article class="article-card"><h2>Stack technique</h2><div class="article-grid">
+        <div class="article-item"><strong>Frontend</strong><span>Next.js 16, React 19, TypeScript</span></div>
+        <div class="article-item"><strong>Styling</strong><span>Tailwind CSS 4</span></div>
+        <div class="article-item"><strong>Database</strong><span>SQLite (better-sqlite3)</span></div>
+        <div class="article-item"><strong>Content</strong><span>MDX Editor, react-markdown, rehype-raw</span></div>
+        <div class="article-item"><strong>Auth</strong><span>bcryptjs (session-based admin auth)</span></div>
+        <div class="article-item"><strong>Validation</strong><span>Zod</span></div>
+        <div class="article-item"><strong>Images</strong><span>Sharp + Next.js Image optimization</span></div>
+        <div class="article-item"><strong>Hosting media</strong><span>Cloudinary remote images</span></div>
+      </div><div class="article-highlight"><span class="i18n-fr">Pourquoi c'est fort: stack simple a maintenir, rapide a deployer, et tres efficace pour le contenu marketing.</span><span class="i18n-en">Why it works: simple stack to maintain, fast to ship, and highly efficient for marketing content.</span></div></article></section>
+
+      <section class="article-section"><article class="article-card"><h2>Architecture</h2><ul class="article-list">
+        <li><span class="i18n-fr">Full-stack Next.js App Router dans un codebase unique.</span><span class="i18n-en">Full-stack Next.js App Router in a single codebase.</span></li>
+        <li><span class="i18n-fr">SSR + pages statiques pour equilibrer SEO, rapidite et cout.</span><span class="i18n-en">SSR + static pages to balance SEO, speed, and cost.</span></li>
+        <li><span class="i18n-fr">Base SQLite fichier, sans serveur DB separe.</span><span class="i18n-en">File-based SQLite DB, no separate DB server needed.</span></li>
+        <li><span class="i18n-fr">Admin panel protege par session auth.</span><span class="i18n-en">Admin panel protected by session auth.</span></li>
+        <li><span class="i18n-fr">API: /api/contact et /api/admin/* (articles, messages, upload).</span><span class="i18n-en">API: /api/contact and /api/admin/* (articles, messages, upload).</span></li>
+      </ul></article></section>
+
+      <section class="article-section"><article class="article-card"><h2>Fonctionnalites qui donnent envie d'utiliser le site</h2><ul class="article-list">
+        <li><span class="i18n-fr">Hero video + CTA, story du groupe, embed Spotify, sponsors, galerie projets.</span><span class="i18n-en">Hero video + CTA, band story, Spotify embed, sponsors, project gallery.</span></li>
+        <li><span class="i18n-fr">Testimonials equipe/clients pour renforcer la confiance.</span><span class="i18n-en">Team/client testimonials to build trust.</span></li>
+        <li><span class="i18n-fr">Contact form RGPD + pages privacy/cookies.</span><span class="i18n-en">GDPR contact form + privacy/cookie pages.</span></li>
+        <li><span class="i18n-fr">Admin complet: login, first-time setup, articles draft/publish via MDX editor.</span><span class="i18n-en">Full admin: login, first-time setup, draft/publish articles via MDX editor.</span></li>
+        <li><span class="i18n-fr">Inbox messages: read/unread/delete.</span><span class="i18n-en">Messages inbox: read/unread/delete.</span></li>
+        <li><span class="i18n-fr">SEO pro: sitemap.xml, robots.txt, JSON-LD, Open Graph, meta tags.</span><span class="i18n-en">Pro SEO: sitemap.xml, robots.txt, JSON-LD, Open Graph, meta tags.</span></li>
+      </ul></article></section>
+    </main>
+  </body>
+</html>
+
